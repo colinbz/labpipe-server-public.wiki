@@ -9,9 +9,9 @@ JSON
 
 **Requires authentication?**
 
-Optional
+Optional [HTTP Basic Authentication](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization)
 
-Read more about [access control configuration]().
+Read more about [access control configuration](https://github.com/colin-bz/labpipe-server-public/wiki/Access-Control).
 
 ### Parameters
 
@@ -106,7 +106,7 @@ curl [--user token:key] http://try-server.labpipe.org:7777/api/form/template/cod
 ```
 
 ## GET /api/form/template/study/:studyCode/instrument/:instrumentCode
-Returns form template specified by `studyCode` and `instrumentCode`.
+Returns list of form templates specified by `studyCode` and `instrumentCode`.
 
 ### Resource Information
 
@@ -116,13 +116,13 @@ JSON
 
 **Requires authentication?**
 
-Optional
+Optional [HTTP Basic Authentication](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization)
 
-Read more about [access control configuration]().
+Read more about [access control configuration](https://github.com/colin-bz/labpipe-server-public/wiki/Access-Control).
 
 ### Parameters
 
-[HTTP Basic Authentication](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) is required in the request.
+No additional parameter required.
 
 ### Example Request
 ```bash
@@ -131,7 +131,7 @@ curl [--user token:key] http://try-server.labpipe.org:7777/api/form/template/stu
 
 ### Example Response
 ```json
-{
+[{
     "code": "example-form",
     "name": "Example Form",
     "template": {
@@ -209,5 +209,5 @@ curl [--user token:key] http://try-server.labpipe.org:7777/api/form/template/stu
     "instrument_code": "R",
     "notification_style": "ADMIN_ONLY",
     "notification_subject": "Notification email subject"
-}
+}]
 ```

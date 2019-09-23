@@ -16,7 +16,9 @@ No
 Not required.
 
 ### Example Request
-`curl http://try-server.labpipe.org:7777/api/general/connect/public`
+```bash
+curl http://try-server.labpipe.org:7777/api/general/connect/public
+```
 
 ### Example Response
 | Status | Message |
@@ -42,7 +44,9 @@ Yes
 [HTTP Basic Authentication](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) is required in the request. Use operator `username` and `password` for user authentication. Find out more about how to [create operator on the server]().
 
 ### Example Request
-`curl --user username:password http://try-server.labpipe.org:7777/api/general/connect/auth`
+```bash
+curl --user username:password http://try-server.labpipe.org:7777/api/general/connect/auth
+```
 
 ### Example Response
 | Status | Message |
@@ -68,7 +72,9 @@ Yes
 [HTTP Basic Authentication](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) is required in the request. Use access token `token` and `key` for token authentication. Find out more about how to [create access token on the server]().
 
 ### Example Request
-`curl --user token:key http://try-server.labpipe.org:7777/api/general/connect/token`
+```bash
+curl --user token:key http://try-server.labpipe.org:7777/api/general/connect/token
+```
 
 ### Example Response
 | Status | Message |
@@ -95,7 +101,9 @@ Yes
 [HTTP Basic Authentication](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) is required in the request. Use operator `username` and `password` for user authentication. Find out more about how to [create operator on the server]().
 
 ### Example Request
-`curl --user username:password http://try-server.labpipe.org:7777/api/general/connect/auth`
+```bash
+curl --user username:password http://try-server.labpipe.org:7777/api/general/connect/auth
+```
 
 ### Example Response
 | Status | Message |

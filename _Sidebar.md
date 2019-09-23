@@ -3,4 +3,8 @@
 * [Command Line](https://github.com/colin-bz/labpipe-server-public/wiki/Command-Line)
 * [API Endpoints](https://github.com/colin-bz/labpipe-server-public/wiki/API-Endpoints)
     * [Connection Status](https://github.com/colin-bz/labpipe-server-public/wiki/Connection)
+    * [Parameter](https://github.com/colin-bz/labpipe-server-public/wiki/Parameter)
     * [Form Template](https://github.com/colin-bz/labpipe-server-public/wiki/Form-Template)
+    * [Record](https://github.com/colin-bz/labpipe-server-public/wiki/Record)
+    * [Query](https://github.com/colin-bz/labpipe-server-public/wiki/Query)
+* [Access Control](https://github.com/colin-bz/labpipe-server-public/wiki/Access-Control)
