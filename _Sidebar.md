@@ -1,6 +1,7 @@
 * [Home](https://github.com/colin-bz/labpipe-server-public/wiki)
-* [Configuration File](https://github.com/colin-bz/labpipe-server-public/wiki/Configuration-File)
+* [Installation](https://github.com/colin-bz/labpipe-server-public/wiki/Installation)
 * [Command Line](https://github.com/colin-bz/labpipe-server-public/wiki/Command-Line)
+* [Configuration File](https://github.com/colin-bz/labpipe-server-public/wiki/Configuration-File)
 * [API Endpoints](https://github.com/colin-bz/labpipe-server-public/wiki/API-Endpoints)
     * [Connection Status](https://github.com/colin-bz/labpipe-server-public/wiki/Connection)
     * [Parameter](https://github.com/colin-bz/labpipe-server-public/wiki/Parameter)
